@@ -1,6 +1,6 @@
 # Maintainer: dolphinoracle <dolphinoracle@gmail.com>
 pkgname=desktop-defaults-mx-kde
-pkgver=25.09.02mx25
+pkgver=26.02
 pkgrel=1
 pkgdesc="Metapackage for desktop defaults for MX Linux KDE/plasma"
 arch=('any')
@@ -20,11 +20,7 @@ package() {
     # Install xdg files to /etc/xdg
     cp -r "$srcdir/../xdg" "$pkgdir/etc/"
 
-    # Install sddm.conf to /etc/
-    cp "$srcdir/../etc/sddm.conf" "$pkgdir/etc/"
-
-    # Install SDDM themes
-    mkdir -p "$pkgdir/usr/share/sddm/themes"
-    cp -r "$srcdir/../breeze" "$pkgdir/usr/share/sddm/themes/"
-    cp -r "$srcdir/../monochrome" "$pkgdir/usr/share/sddm/themes/"
+    # Install autologin login file
+    mkdir -p  "$pkgdir/etc/plasmalogin.conf.d"
+    cp "$srcdir/../etc/plasmalogin.conf.d/autologin.conf" "$pkgdir/etc/plasmalogin.conf.d/"
 }
