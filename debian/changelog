@@ -1,3 +1,9 @@
+desktop-defaults-mx-kde (26.09.01mx25) mx; urgency=medium
+
+  * update mx version (25.3)
+
+ -- Dolphin Oracle <dolphinoracle@gmail.com>  Sat, 12 Sep 2026 21:26:39 -0400
+
 desktop-defaults-mx-kde (26.05.01mx25) mx; urgency=medium
 
   * bump version
