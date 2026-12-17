@@ -1,9 +1,8 @@
 desktop-defaults-mx-kde (26.12.1mx25) mx; urgency=medium
 
   * update mx version (25.4)
-  * add additional items for kinfocenter as depends
 
- -- Dolphin Oracle <dolphinoracle@gmail.com>  Thu, 17 Dec 2026 10:18:02 -0500
+ -- Dolphin Oracle <dolphinoracle@gmail.com>  Sat, 05 Dec 2026 21:27:10 -0500
 
 desktop-defaults-mx-kde (26.09.01mx25) mx; urgency=medium
 
